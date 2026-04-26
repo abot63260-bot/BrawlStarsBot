@@ -3,7 +3,7 @@ from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, ContextTypes
 from telegram.constants import ParseMode
 
-TOKEN = "ВСТАВЬ_НОВЫЙ_ТОКЕН"
+TOKEN = "8644384412:AAFi1bGQdE9dm9rLnCi51lvpLaXphdUyx0s"
 
 logging.basicConfig(
     format="%(asctime)s - %(name)s - %(levelname)s - %(message)s",
